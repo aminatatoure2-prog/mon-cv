@@ -1,0 +1,330 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aminata Touré — CV Interactif</title>
+  <meta name="description" content="CV interactif d'Aminata Touré, étudiante en Licence 2 Informatique à l'Université Iba Der Thiam de Thiès.">
+ 
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+ 
+  <!-- Font Awesome (icônes) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+ 
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+ 
+  <div class="mobile-bar">
+    <button class="nav__toggle" id="navToggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+      <span></span><span></span><span></span>
+    </button>
+    <span class="nav__brand">AT<span class="nav__brand-dot">.</span></span>
+  </div>
+ 
+  <button class="theme-toggle" id="themeToggle" type="button" aria-label="Basculer le thème clair / sombre">
+    <i class="fa-solid fa-moon" id="themeIcon"></i>
+  </button>
+ 
+  <div class="layout">
+ 
+    <header class="sidebar" id="sidebar">
+ 
+      <div class="sidebar__intro">
+        <div class="sidebar__photo-wrap">
+          <img src="image/image.png" alt="Photo de profil d'Aminata Touré" class="sidebar__photo" width="160" height="160">
+        </div>
+        <h1 class="sidebar__name">Aminata Touré</h1>
+        <p class="sidebar__title">Étudiante en Licence 2 Informatique</p>
+      </div>
+ 
+      <ul class="sidebar__contact">
+        <li><i class="fa-solid fa-envelope"></i> minatatoure2008@gmail.com</li>
+        <li><i class="fa-solid fa-phone"></i> +221 77 062 74 53</li>
+        <li><i class="fa-solid fa-location-dot"></i> Dakar · études à Thiès</li>
+        <li><i class="fa-solid fa-graduation-cap"></i> Univ. Iba Der Thiam de Thiès</li>
+      </ul>
+ 
+      <nav class="sidebar__nav">
+        <ul id="navMenu">
+          <li><a href="#about"><i class="fa-solid fa-user"></i> À propos</a></li>
+          <li><a href="#formation"><i class="fa-solid fa-graduation-cap"></i> Formation</a></li>
+          <li><a href="#experiences"><i class="fa-solid fa-laptop-code"></i> Expérience</a></li>
+          <li><a href="#projets"><i class="fa-solid fa-diagram-project"></i> Projets</a></li>
+          <li><a href="#contact"><i class="fa-solid fa-paper-plane"></i> Contact</a></li>
+        </ul>
+      </nav>
+ 
+      <section class="sidebar__block" id="competences-sidebar">
+        <h2 class="sidebar__block-title">Compétences</h2>
+        <ul class="skills" id="skillsList">
+          <li class="skill" data-percent="75">
+            <div class="skill__head">
+              <span class="skill__name">HTML5</span>
+              <span class="skill__percent">75%</span>
+            </div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+          <li class="skill" data-percent="65">
+            <div class="skill__head">
+              <span class="skill__name">CSS3</span>
+              <span class="skill__percent">65%</span>
+            </div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+          <li class="skill" data-percent="55">
+            <div class="skill__head">
+              <span class="skill__name">JavaScript</span>
+              <span class="skill__percent">55%</span>
+            </div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+          <li class="skill" data-percent="70">
+  <div class="skill__head">
+    <span class="skill__name">PHP</span>
+    <span class="skill__percent">70%</span>
+  </div>
+  <div class="skill__track"> <div class="skill__fill"></div>
+  </div>
+</li>
+<li class="skill" data-percent="70">
+  <div class="skill__head">
+    <span class="skill__name">C</span>
+    <span class="skill__percent">70%</span>
+  </div>
+  <div class="skill__track">
+    <div class="skill__fill"></div>
+  </div>
+</li>
+ 
+<li class="skill" data-percent="75">
+  <div class="skill__head">
+    <span class="skill__name">Java</span>
+    <span class="skill__percent">75%</span>
+  </div>
+  <div class="skill__track">
+    <div class="skill__fill"></div>
+  </div>
+</li>
+        </ul>
+ 
+        
+      </section>
+ 
+      <section class="sidebar__block" id="reseaux-sidebar">
+        <h2 class="sidebar__block-title"><i class="fa-solid fa-network-wired"></i> Réseaux</h2>
+        <ul class="tags">
+          <li>Segmentation réseau</li>
+          <li>Adressage IPv4</li>
+        </ul>
+      </section>
+ 
+      <section class="sidebar__block" id="langues-sidebar">
+        <h2 class="sidebar__block-title">Langues</h2>
+        <ul class="languages" id="languagesList">
+          <li class="skill" data-percent="100">
+            <div class="languages__row"><span>Wolof</span><span class="lang-badge">Maternelle</span></div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+          <li class="skill" data-percent="90">
+            <div class="languages__row"><span>Français</span><span class="lang-badge">Courant</span></div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+          <li class="skill" data-percent="35">
+            <div class="languages__row"><span>Anglais</span><span class="lang-badge">En formation</span></div>
+            <div class="skill__track"><div class="skill__fill"></div></div>
+          </li>
+        </ul>
+        <p class="sidebar__note">Formation en cours au centre d'apprentissage pratique de la langue anglaise.</p>
+      </section>
+      
+ <section class="sidebar__block" id="interets-sidebar">
+  <h2 class="sidebar__block-title">Centres d'intérêt</h2>
+  <ul class="interests">
+    <li><i class="fa-solid fa-book"></i> Lecture</li>
+    <li><i class="fa-solid fa-code"></i> Développement Web</li>
+    <li><i class="fa-solid fa-store"></i> Entrepreneuriat</li>
+    <li><i class="fa-solid fa-network-wired"></i> Réseaux Informatiques</li>
+  </ul>
+</section>
+ 
+      <div class="sidebar__social">
+        <a href="https://www.linkedin.com/in/aminata-tourè-8a4301391" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
+        <a href="mailto:minatatoure2008@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a>
+        <a href="https://github.com/aminatatoure2-prog">  <i class="fa-brands fa-github"></i> </a>
+
+      </div>
+    </header>
+ 
+    <main class="content">
+ 
+      <section class="section" id="about">
+        <div class="container">
+          <div class="about__text">
+            <p class="section-eyebrow">Présentation</p>
+            <h2 class="section-title">À propos de moi</h2>
+            <p>
+              Je suis étudiante en deuxième année de Licence Informatique à l'Université Iba Der Thiam de Thiès.
+               Au cours de ma formation, j'ai acquis des connaissances en HTML, CSS, JavaScript, C, Java et PHP. 
+               Curieuse et motivée, je m'intéresse particulièrement au développement web et aux réseaux informatiques, tout en cherchant à renforcer continuellement mes compétences.
+            </p>
+            <p>
+              En parallèle de mes études, je suis aussi entrepreneuse : je gère une
+              activité de vente en ligne, ce qui m'a appris à communiquer efficacement
+              avec mes clients. Curieuse et déterminée, j'aime allier rigueur technique
+              et sens du contact dans tout ce que j'entreprends.
+            </p>
+          </div>
+        </div>
+      </section>
+ 
+      <section class="section section--alt" id="formation">
+        <div class="container">
+          <p class="section-eyebrow">Parcours</p>
+          <h2 class="section-title">Formation</h2>
+ 
+          <ol class="timeline">
+            <li class="timeline__item">
+              <span class="timeline__date">2024 — 2025</span>
+              <div class="timeline__card">
+                <h3>Licence 2 Informatique</h3>
+                <p>Université Iba Der Thiam de Thiès · en cours</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__date">2023 — 2024</span>
+              <div class="timeline__card">
+                <h3>Licence 1 Mathématiques-Informatique</h3>
+                <p>Université Iba Der Thiam de Thiès</p>
+              </div>
+            </li>
+            <li class="timeline__item">
+              <span class="timeline__date">2022 — 2023</span>
+              <div class="timeline__card">
+                <h3>Baccalauréat, série S2</h3>
+                <p>Lycée de Yeumbeul</p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+ 
+      <section class="section" id="experiences">
+        <div class="container">
+          <p class="section-eyebrow">Pratique</p>
+          <h2 class="section-title">Expérience</h2>
+ 
+          <article class="exp-card">
+            <div class="exp-card__icon" aria-hidden="true"><i class="fa-solid fa-shop"></i></div>
+            <div>
+              <h3>Vente en ligne — Entrepreneuse indépendante</h3>
+              <p class="exp-card__meta">Activité personnelle · en parallèle de mes études</p>
+              <p>
+                Je gère ma propre activité de vente en ligne : présentation des produits,
+                échanges avec les clients et suivi des commandes. Cette expérience m'a permis
+                de développer mon sens du contact et ma capacité à communiquer efficacement
+                avec une clientèle.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+ 
+      <section class="section section--alt" id="projets">
+        <div class="container">
+          <p class="section-eyebrow">Réalisations</p>
+          <h2 class="section-title">Projets réalisés</h2>
+ 
+          <div class="projects-grid">
+            <article class="project-card">
+              <div class="project-card__top">
+                <i class="fa-solid fa-users"></i>
+                <span class="project-card__tag">C · Java · PHP</span>
+              </div>
+              <h3>Projet de groupe</h3>
+              <p>Conception d'une application en équipe dans le cadre de ma Licence Informatique, avec répartition des tâches et travail collaboratif.</p>
+            </article>
+ 
+            <article class="project-card">
+              <div class="project-card__top">
+                <i class="fa-solid fa-user"></i>
+                <span class="project-card__tag">C · Java · PHP</span>
+              </div>
+              <h3>Projet individuel</h3>
+              <p>Réalisation en autonomie d'une application académique, de la conception à la mise en œuvre, en mobilisant les langages appris en cours.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+ 
+      <section class="section" id="contact">
+        <div class="container contact__grid">
+          <div>
+            <p class="section-eyebrow">Contact</p>
+            <h2 class="section-title">Travaillons ensemble</h2>
+            <p>
+              Une question, une opportunité de stage, ou simplement envie d'échanger ?
+              N'hésitez pas à m'envoyer un message.
+            </p>
+ 
+            <ul class="contact-info">
+              <li><i class="fa-solid fa-envelope"></i> minatatoure2008@gmail.com</li>
+              <li><i class="fa-solid fa-phone"></i> +221 77 062 74 53</li>
+              <li><i class="fa-solid fa-location-dot"></i> Dakar, Sénégal</li>
+              <li><i class="fa-brands fa-linkedin"></i> linkedin.com/in/aminata-toure</li>
+            </ul>
+          </div>
+ 
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="form-group">
+              <label for="name">Nom</label>
+              <input type="text" id="name" name="name" placeholder="Votre nom">
+              <span class="form-error" id="nameError"></span>
+            </div>
+ 
+            <div class="form-group">
+              <label for="email">E-mail</label>
+              <input type="email" id="email" name="email" placeholder="vous@exemple.com">
+              <span class="form-error" id="emailError"></span>
+            </div>
+ 
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="4" placeholder="Votre message"></textarea>
+              <span class="form-error" id="messageError"></span>
+            </div>
+ 
+            <button type="submit" class="btn btn--primary">Envoyer le message</button>
+            <p class="form-success" id="formSuccess" role="status"></p>
+          </form>
+        </div>
+      </section>
+ 
+      <footer class="footer">
+        <div class="container footer__grid">
+          <p class="footer__tagline">CV conçu et codé en HTML, CSS &amp; JavaScript natif.</p>
+ 
+          <ul class="footer__social">
+            <li><a href="https://www.linkedin.com/in/aminata-tourè-8a4301391" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a></li>
+            <li><a href="mailto:minatatoure2008@gmail.com" aria-label="E-mail"><i class="fa-solid fa-envelope"></i></a></li>
+            <li> <a href="https://github.com/aminatatoure2-prog">  <i class="fa-brands fa-github"></i> </a></li>
+          </ul>
+ 
+          <p class="footer__legal">© 2026 Aminata Touré — Projet académique, Licence 2 Informatique.</p>
+        </div>
+      </footer>
+ 
+    </main>
+  </div>
+ 
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Retour en haut de la page">
+    <i class="fa-solid fa-arrow-up"></i>
+  </button>
+ 
+  <script src="js/script.js"></script>
+</body>
+</html>
